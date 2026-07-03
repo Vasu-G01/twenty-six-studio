@@ -1,0 +1,19 @@
+@import "tailwindcss"; 
+/* body{
+    background-color: #fd2c2a;
+} */
+
+Canvas{
+    pointer-events: none;
+}
+
+body{
+    transition: all cubic-bezier(0.23, 1, 0.320, 1) 1s;
+    background-color: white;
+    color: black;
+}
+
+span.growing{
+    background-color: #fd2c2a;
+}
+
