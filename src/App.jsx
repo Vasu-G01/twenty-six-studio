@@ -71,7 +71,7 @@ const App = () => {
         {showCanvas && data[0].map((canvadets, index) => (
           <Canvas key={index} details={canvadets} />
         ))}
-        <div className='w-full min-h-scree'>
+        <div className='w-full min-h-screen'>
           <nav style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1rem 2rem', top: 0, zIndex: 10 }}>
             <div className='font-semibold'>twentysixstudios</div>
             <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'center', marginLeft: 'auto' }}>
@@ -83,16 +83,16 @@ const App = () => {
             </div>
           </nav>
           <div className='mt-10 textContainer w-full px-[20%]'>
-            <div className='text w-[70%]'>
+            <div className='text w-[80%]'>
               <h3 className='text-3xl leading-[1.5]'>At Twentysixstudio, we build digital assets and immersive experiences for purposeful brands.</h3>
-              <p className='text-md w-[80%] mt-6 font-regular'>We're a boutique production studio focused on design, animation, and technology, constantly rethinking what digital craft can do for present-day ads and campaigns.</p>
+              <p className='text-md w-[90%] mt-6 font-regular'>We're a boutique production studio focused on design, animation, and technology, constantly rethinking what digital craft can do for present-day ads and campaigns.</p>
               <p className='text-md mt-10'>Scroll</p>
             </div>
           </div>
           <div className='w-full bottom-0 left-0'>
             <h1
             ref={headingref} 
-            className='text-[8rem] lg:text-[12rem] tracking-tight font-normal leading-none cursor-pointer mt-10 left-0 max-w-full'>Twenty<br className='lg:hidden' />Six<br className='lg:hidden' />Studio</h1>
+            className='text-[6rem] lg:text-[10rem] tracking-tight font-normal leading-none cursor-pointer mt-10 left-0 max-w-full'>Twenty<br className='lg:hidden' />Six<br className='lg:hidden' />Studio</h1>
           </div>
         </div>
       </div>

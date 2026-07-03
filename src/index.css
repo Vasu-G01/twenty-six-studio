@@ -3,6 +3,11 @@
     background-color: #fd2c2a;
 } */
 
+/* Responsive root font-size for fluid typography */
+html {
+    font-size: clamp(14px, 1.2vw + 0.6rem, 18px);
+}
+
 Canvas{
     pointer-events: none;
 }
