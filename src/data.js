@@ -6,8 +6,8 @@ export default [
             duration: 3,
             size: 188,
             top: 16,
-            left: 7,
-            zIndex: -1,
+            left: 0,
+            zIndex: 0,
         },
         {
             startIndex: 150,
@@ -25,7 +25,7 @@ export default [
             size: 160,
             top: 49,
             left: 58,
-            zIndex: 0,
+            zIndex: 1,
         },
         {
             startIndex: 450,
@@ -34,7 +34,7 @@ export default [
             size: 137,
             top: 20,
             left: 40,
-            zIndex: 1,
+            zIndex: -1,
         },
         {
             startIndex: 600,
@@ -43,7 +43,7 @@ export default [
             size: 269,
             top: 4,
             left: 68,
-            zIndex: 2,
+            zIndex:1,
         },
         {
             startIndex: 750,
@@ -52,7 +52,7 @@ export default [
             size: 205,
             top: 50,
             left: 2,
-            zIndex:0,
+            zIndex:1,
         },
         {
             startIndex: 900,
@@ -81,7 +81,7 @@ export default [
             size: 122,
             top: 2,
             left: 64,
-            zIndex: 0,
+            zIndex: 1,
         },
         {
             startIndex: 300,
@@ -90,7 +90,7 @@ export default [
             size: 197,
             top: 70,
             left: 56,
-            zIndex: 0,
+            zIndex: 1,
         },
         {
             startIndex: 450,
@@ -99,7 +99,7 @@ export default [
             size: 162,
             top: 72,
             left: 11,
-            zIndex: 0,
+            zIndex: 1,
         },
         {
             startIndex: 600,
@@ -108,7 +108,7 @@ export default [
             size: 122,
             top: 32,
             left: 84,
-            zIndex: 0,
+            zIndex: 1,
         },
         {
             startIndex: 750,
@@ -117,7 +117,7 @@ export default [
             size: 197,
             top: 20,
             left: 56,
-            zIndex: 0,
+            zIndex: 1,
         },
     ],
     [
